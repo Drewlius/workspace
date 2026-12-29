@@ -22,13 +22,13 @@
   "devDependencies": {
     "@playwright/test": "^1.40.0",
     "@sveltejs/vite-plugin-svelte": "^5.0.3",
-    "happy-dom": "^20.0.10",
+    "happy-dom": "^21.0.4",
     "lint-staged": "^16.1.2",
     "prettier": "^3.5.3",
     "prettier-plugin-svelte": "^3.3.3",
-    "svelte": "^5.16.0",
-    "vite": "^6.3.5",
-    "vitest": "^3.2.4"
+    "svelte": "^5.63.0",
+    "vite": "^6.4.6",
+    "vitest": "^4.1.11"
   },
   "dependencies": {
     "@codemirror/lang-cpp": "^6.0.3",
