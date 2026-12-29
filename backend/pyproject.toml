@@ -8,13 +8,13 @@ requires-python = ">=3.13"
 dependencies = [
     "asyncpg==0.30.0",
     "boto3>=1.42.18",
-    "certifi==2025.4.26",
+    "certifi==2026.10.18",
     "cffi==1.17.1",
     "channels==4.0.0",
     "channels-redis==4.1.0",
     "charset-normalizer==3.4.2",
     "cryptography==45.0.4",
-    "django==5.2.3",
+    "django==5.2.20",
     "django-allauth==65.9.0",
     "django-anymail==13.0",
     "django-cors-headers>=4.9.0",
@@ -24,7 +24,7 @@ dependencies = [
     "django-rq==3.0.1",
     "gunicorn>=23.0.0",
     "html2text==2025.4.15",
-    "idna==3.10",
+    "idna==3.15",
     "litellm>=1.80.7",
     "markdown2>=2.5.4",
     "oauthlib==3.2.2",
@@ -35,7 +35,7 @@ dependencies = [
     "pycparser==2.22",
     "pycrdt-websocket[django]>=0.16.0",
     "pydantic[email]>=2.12.3",
-    "pyjwt==2.10.1",
+    "pyjwt==2.15.0",
     "python-decouple==3.8",
     "redis==6.2.0",
     "requests==2.32.4",
@@ -50,7 +50,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "black>=25.12.0",
+    "black>=26.10.1",
     "daphne==4.1.0",
     "django-debug-toolbar==5.2.0",
     "factory-boy==3.3.3",
